@@ -69,8 +69,8 @@ Kape is a warm, dark color scheme for **Zed** code editor, rooted in coffee, ear
 
 | Element | Hex |
 |---------|-----|
-| Background | `#181616` |
-| Surface | `#1e1b1b` |
+| Background | `#060505` |
+| Surface | `#100f0e` |
 | Text | `#d4be98` |
 | Muted Text | `#928374` |
 | Keywords | `#7b8fd4` |
